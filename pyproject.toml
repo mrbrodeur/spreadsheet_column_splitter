@@ -1,6 +1,6 @@
 [project]
 name = "spreadsheet_column_splitter"
-version = "0.1.0"
+version = "0.1.1"
 authors = [
     { name="Marc Brodeur", email="github.n2hj4@simplelogin.com"}
 ]
