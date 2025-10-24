@@ -1,10 +1,14 @@
 [project]
 name = "spreadsheet_column_splitter"
-version = "0.1.1"
+version = "0.1.2"
 authors = [
     { name="Marc Brodeur", email="github.n2hj4@simplelogin.com"}
 ]
 description = "Group and split a csv or Excel into separate files based on data in a column."
+urls = {
+    "Homepage" = "https://github.com/mrbrodeur/spreadsheet_column_splitter",
+    "Source" = "https://github.com/mrbrodeur/spreadsheet_column_splitter",
+}
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
