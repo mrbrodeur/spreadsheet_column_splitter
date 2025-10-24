@@ -5,10 +5,6 @@ authors = [
     { name="Marc Brodeur", email="github.n2hj4@simplelogin.com"}
 ]
 description = "Group and split a csv or Excel into separate files based on data in a column."
-urls = {
-    "Homepage" = "https://github.com/mrbrodeur/spreadsheet_column_splitter",
-    "Source" = "https://github.com/mrbrodeur/spreadsheet_column_splitter",
-}
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -21,6 +17,10 @@ classifiers = [
 ]
 license = "MIT"
 license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+"Homepage" = "https://github.com/mrbrodeur/spreadsheet_column_splitter"
+"Source" = "https://github.com/mrbrodeur/spreadsheet_column_splitter"
 
 [build-system]
 requires = ["uv_build >= 0.8.17, <0.9.0"]
